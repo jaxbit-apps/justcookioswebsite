@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button"
 import { ArrowRight } from "lucide-react"
+import Image from "next/image"
 
 export function CTA() {
   return (
@@ -19,19 +20,42 @@ export function CTA() {
                 Start your 7-day free trial today. No credit card required. No auto-charge after trial. Better features
                 for just $3/month.
               </p>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <Button size="lg" className="rounded-full text-base px-8 h-12 w-full sm:w-auto">
-                  Start Free Trial
-                  <ArrowRight className="ml-2 w-5 h-5" />
-                </Button>
-                <Button
-                  size="lg"
-                  variant="outline"
-                  className="rounded-full text-base px-8 h-12 w-full sm:w-auto bg-transparent"
+
+              {/* Download Badges */}
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+                <a
+                  href={process.env.NEXT_PUBLIC_APP_STORE_URL || "https://apps.apple.com/"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-transform hover:scale-105"
                 >
-                  Download on iOS
-                </Button>
+                  <Image
+                    src="/badges/app-store.svg"
+                    alt="Download on the App Store"
+                    width={120}
+                    height={40}
+                    className="h-[40px] w-auto"
+                  />
+                </a>
+                <a
+                  href={process.env.NEXT_PUBLIC_PLAY_STORE_URL || "https://play.google.com/store"}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-transform hover:scale-105"
+                >
+                  <Image
+                    src="/badges/google-play.svg"
+                    alt="Get it on Google Play"
+                    width={135}
+                    height={40}
+                    className="h-[40px] w-auto"
+                  />
+                </a>
               </div>
+
+              <p className="text-sm text-muted-foreground">
+                7-day free trial • No credit card required • Cancel anytime
+              </p>
             </div>
           </div>
         </div>

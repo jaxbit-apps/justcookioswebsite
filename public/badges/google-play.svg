@@ -1,0 +1,36 @@
+<svg width="135" height="40" viewBox="0 0 135 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="135" height="40" rx="5" fill="black"/>
+  <path d="M8.44531 7.85156C8.22656 8.07031 8.10156 8.42969 8.10156 8.91406V31.0859C8.10156 31.5703 8.22656 31.9297 8.44531 32.1484L8.50781 32.2109L20.5078 20.2109V20V19.7891L8.50781 7.78906L8.44531 7.85156Z" fill="url(#paint0_linear)"/>
+  <path d="M24.5078 24.2109L20.5078 20.2109V20V19.7891L24.5078 15.7891L24.5859 15.8359L29.1953 18.5859C30.5859 19.3672 30.5859 20.6328 29.1953 21.4141L24.5859 24.1641L24.5078 24.2109Z" fill="url(#paint1_linear)"/>
+  <path d="M24.5859 24.1641L20.5078 20.0859L8.44531 32.1484C8.88281 32.6016 9.60156 32.6484 10.4453 32.1953L24.5859 24.1641Z" fill="url(#paint2_linear)"/>
+  <path d="M24.5859 15.8359L10.4453 7.80469C9.60156 7.35156 8.88281 7.39844 8.44531 7.85156L20.5078 19.9141L24.5859 15.8359Z" fill="url(#paint3_linear)"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="19.3438" y1="8.99219" x2="2.89844" y2="25.4375" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00A0FF"/>
+      <stop offset="0.0066" stop-color="#00A1FF"/>
+      <stop offset="0.2601" stop-color="#00BEFF"/>
+      <stop offset="0.5122" stop-color="#00D2FF"/>
+      <stop offset="0.7604" stop-color="#00DFFF"/>
+      <stop offset="1" stop-color="#00E3FF"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear" x1="31.0547" y1="20" x2="7.74219" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE000"/>
+      <stop offset="0.4087" stop-color="#FFBD00"/>
+      <stop offset="0.7754" stop-color="#FFA500"/>
+      <stop offset="1" stop-color="#FF9C00"/>
+    </linearGradient>
+    <linearGradient id="paint2_linear" x1="22.9141" y1="22.4375" x2="-1.58594" y2="46.9375" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3A44"/>
+      <stop offset="1" stop-color="#C31162"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear" x1="5.33594" y1="-3.15625" x2="14.7422" y2="6.25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32A071"/>
+      <stop offset="0.0685" stop-color="#2DA771"/>
+      <stop offset="0.4762" stop-color="#15CF74"/>
+      <stop offset="0.8009" stop-color="#06E775"/>
+      <stop offset="1" stop-color="#00F076"/>
+    </linearGradient>
+  </defs>
+  <text x="38" y="13" fill="white" font-family="Arial, sans-serif" font-size="5.5" font-weight="normal">GET IT ON</text>
+  <text x="38" y="26" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="600">Google Play</text>
+</svg>

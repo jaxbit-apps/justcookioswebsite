@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { Check } from "lucide-react"
+import Image from "next/image"
 
 export function Pricing() {
   return (
@@ -33,9 +34,37 @@ export function Pricing() {
               </div>
             </div>
 
-            <Button size="lg" className="w-full rounded-full mb-6">
-              Start 7-Day Free Trial
-            </Button>
+            {/* Download Badges */}
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-6">
+              <a
+                href={process.env.NEXT_PUBLIC_APP_STORE_URL || "https://apps.apple.com/"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-transform hover:scale-105 w-full sm:w-auto flex justify-center"
+              >
+                <Image
+                  src="/badges/app-store.svg"
+                  alt="Download on the App Store"
+                  width={120}
+                  height={40}
+                  className="h-[40px] w-auto"
+                />
+              </a>
+              <a
+                href={process.env.NEXT_PUBLIC_PLAY_STORE_URL || "https://play.google.com/store"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-transform hover:scale-105 w-full sm:w-auto flex justify-center"
+              >
+                <Image
+                  src="/badges/google-play.svg"
+                  alt="Get it on Google Play"
+                  width={135}
+                  height={40}
+                  className="h-[40px] w-auto"
+                />
+              </a>
+            </div>
 
             <ul className="space-y-3">
               <li className="flex items-start gap-3">

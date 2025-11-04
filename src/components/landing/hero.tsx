@@ -29,18 +29,55 @@ export function Hero() {
             with automatic calorie tracking, smart cook mode, and meal planning—all for just $3/month.
           </p>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16 animate-fade-in-up animation-delay-200">
-            <Button size="lg" className="rounded-full text-base px-8 h-12 w-full sm:w-auto">
-              Start 7-Day Free Trial
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
+          {/* Platform Availability */}
+          <p className="text-sm text-muted-foreground mb-6 animate-fade-in-up animation-delay-200">
+            Available for iOS and Android
+          </p>
+
+          {/* Download Badges */}
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8 animate-fade-in-up animation-delay-300">
+            <a
+              href={process.env.NEXT_PUBLIC_APP_STORE_URL || "https://apps.apple.com/"}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-transform hover:scale-105"
+            >
+              <Image
+                src="/badges/app-store.svg"
+                alt="Download on the App Store"
+                width={120}
+                height={40}
+                className="h-[40px] w-auto"
+              />
+            </a>
+            <a
+              href={process.env.NEXT_PUBLIC_PLAY_STORE_URL || "https://play.google.com/store"}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="transition-transform hover:scale-105"
+            >
+              <Image
+                src="/badges/google-play.svg"
+                alt="Get it on Google Play"
+                width={135}
+                height={40}
+                className="h-[40px] w-auto"
+              />
+            </a>
+          </div>
+
+          {/* Watch Demo Button */}
+          <div className="mb-16 animate-fade-in-up animation-delay-400">
             <Button
               size="lg"
               variant="outline"
-              className="rounded-full text-base px-8 h-12 w-full sm:w-auto bg-transparent"
+              className="rounded-full text-base px-8 h-12"
+              asChild
             >
-              Watch Demo
+              <a href={process.env.NEXT_PUBLIC_DEMO_VIDEO_URL || "#demo"}>
+                Watch Demo
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </a>
             </Button>
           </div>
 
